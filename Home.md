@@ -1,1 +1,0 @@
-Welcome to the cxx-maven-plugin wiki!
