@@ -1,4 +1,4 @@
-# Cxx Maven Plugin
+# Introduction to Cxx Maven Plugin
 * This plugin contains various small goals to assist C++ compilation with the Maven build lifecycle.
 
 ## Goals Overview
