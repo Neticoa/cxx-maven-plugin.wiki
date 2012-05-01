@@ -11,8 +11,8 @@
 * cxx-maven-plugin:veraxx vera++ reports generation goal.
 * cxx-maven-plugin:valgrind vera++ reports generation goal.
 
-## Usage
-* Instructions on how to use the Cxx Maven Plugin can be found on the usage page.
+## [Usage](http://franckbonin.github.com/cxx-maven-plugin/plugin-info.html)
+* Instructions on how to use the Cxx Maven Plugin can be found on the [usage page](http://franckbonin.github.com/cxx-maven-plugin/plugin-info.html)
 
 ## Examples
 complete sample
