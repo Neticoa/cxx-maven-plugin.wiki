@@ -16,4 +16,5 @@
 * Instructions on how to use the Cxx Maven Plugin can be found on the [usage page](http://franckbonin.github.com/cxx-maven-plugin/plugin-info.html)
 
 ## Examples
-complete sample
+[pom sample](http://franckbonin.github.com/cxx-maven-plugin/SAMPLE/pom.xml)
+[complete sample](http://franckbonin.github.com/cxx-maven-plugin/SAMPLE/CXX_PROJECT_SAMPLE.tar)
